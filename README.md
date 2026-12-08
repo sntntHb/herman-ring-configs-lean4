@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4736](https://img.shields.io/badge/unsolved--science-PR%20%234736-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4736)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) resolution of the **Section 4.4 configuration-bound question** and **Section 5 Item 9 combinatorial sharpness / period-unboundedness question** in G. Chakraborty, S. Ghora, and T. Nayak, *Herman Rings: Structure, Dynamics, and Open Problems* (`arXiv:2512.24118v1`, `ARXM-30077`).
 
