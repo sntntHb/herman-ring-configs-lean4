@@ -1,0 +1,23 @@
+{
+  "title": "Explicit Bell-Type Bounds, Super-Exponential Growth, and Rigidity for $n$-Cycle Configurations of Herman Rings (arXiv:2512.24118v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) resolution of the Section 4.4 configuration-bound question and Section 5 Item 9 combinatorial sharpness / period-unboundedness question in G. Chakraborty, S. Ghora, and T. Nayak, Herman Rings: Structure, Dynamics, and Open Problems (arXiv:2512.24118v1, ARXM-30077).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2512.24118",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
